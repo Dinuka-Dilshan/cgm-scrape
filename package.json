@@ -1,0 +1,25 @@
+{
+  "name": "cgm scrape",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.0",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "p-limit": "^7.3.0",
+    "patchright": "^1.57.0",
+    "playwright": "^1.58.2"
+  }
+}
