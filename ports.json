@@ -3,3913 +3,3276 @@
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "ADELAIDE",
-    "port_type": "port",
     "port_code": "AUADL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "BELL BAY",
-    "port_type": "port",
     "port_code": "AUBEL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "BRISBANE",
-    "port_type": "port",
     "port_code": "AUBNE"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "BURNIE",
-    "port_type": "port",
     "port_code": "AUBWT"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "CALOUNDRA",
-    "port_type": "port",
     "port_code": "AUCUD"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "DAMPIER",
-    "port_type": "port",
     "port_code": "AUDAM"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "DARWIN",
-    "port_type": "port",
     "port_code": "AUDRW"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "ELWOOD",
-    "port_type": "port",
     "port_code": "AUEWO"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "ESPERANCE",
-    "port_type": "port",
     "port_code": "AUEPR"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "FREMANTLE",
-    "port_type": "port",
     "port_code": "AUFRE"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "GEELONG",
-    "port_type": "port",
     "port_code": "AUGEX"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "GLADSTONE",
-    "port_type": "port",
     "port_code": "AUGLT"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "HOBART",
-    "port_type": "port",
     "port_code": "AUHBA"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "MELBOURNE",
-    "port_type": "port",
     "port_code": "AUMEL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "NEWCASTLE",
-    "port_type": "port",
     "port_code": "AUNTL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "PORT ALMA",
-    "port_type": "port",
     "port_code": "AUPTL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "PORT DALRYMPLE",
-    "port_type": "port",
     "port_code": "AUPTD"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "PORT HEDLAND",
-    "port_type": "port",
     "port_code": "AUPHE"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "PORT KEMBLA",
-    "port_type": "port",
     "port_code": "AUPKL"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "RAVENSTHORPE",
-    "port_type": "port",
     "port_code": "AURAV"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "SUNSHINE",
-    "port_type": "port",
     "port_code": "AU6VC"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "SYDNEY",
-    "port_type": "port",
     "port_code": "AUSYD"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "TAMWORTH",
-    "port_type": "port",
     "port_code": "AUTMW"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "THURSDAY ISLAND (TORRES STRAIT)",
-    "port_type": "port",
     "port_code": "AUTIS"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "TOWNSVILLE",
-    "port_type": "port",
     "port_code": "AUTSV"
   },
   {
     "country_code": "AU",
     "country_name": "Australia",
     "port_name": "VINCENT",
-    "port_type": "port",
     "port_code": "AUVIN"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "BIRGANJ",
-    "port_type": "port",
     "port_code": "BDBRJ"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "CHITTAGONG (CHATTOGRAM)",
-    "port_type": "port",
     "port_code": "BDCGP"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "DHAKA",
-    "port_type": "port",
     "port_code": "BDDAC"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "KAMALAPUR",
-    "port_type": "port",
     "port_code": "BDKAM"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "MONGLA",
-    "port_type": "port",
     "port_code": "BDMGL"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "MUNSHIGANJ",
-    "port_type": "port",
     "port_code": "BDMUN"
   },
   {
     "country_code": "BD",
     "country_name": "Bangladesh",
     "port_name": "PANGAON",
-    "port_type": "port",
     "port_code": "BDPGN"
   },
   {
     "country_code": "KH",
     "country_name": "Cambodia",
     "port_name": "PHNOM PENH",
-    "port_type": "port",
     "port_code": "KHPNH"
   },
   {
     "country_code": "KH",
     "country_name": "Cambodia",
     "port_name": "SIHANOUKVILLE",
-    "port_type": "port",
     "port_code": "KHKOS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ANJI PORT",
-    "port_type": "port",
     "port_code": "CNANJ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ANQING",
-    "port_type": "port",
     "port_code": "CNAQG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BAYUQUAN",
-    "port_type": "port",
     "port_code": "CNBYQ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BEICUN",
-    "port_type": "port",
     "port_code": "CNBIC"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BEIHAI",
-    "port_type": "port",
     "port_code": "CNBHY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BEIJIAO",
-    "port_type": "port",
     "port_code": "CNBIJ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BENGBU",
-    "port_type": "port",
     "port_code": "CNBBU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BOLUO",
-    "port_type": "port",
     "port_code": "CNBOO"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "BUHE",
-    "port_type": "port",
     "port_code": "CNBHE"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CAOFEIDIAN (TANGSHAN)",
-    "port_type": "port",
     "port_code": "CNCFD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHANGSHA",
-    "port_type": "port",
     "port_code": "CNCSH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHANGSHU",
-    "port_type": "port",
     "port_code": "CNCGS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHANGXING",
-    "port_type": "port",
     "port_code": "CNCXD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHANGZHOU",
-    "port_type": "port",
     "port_code": "CNCZX"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHENGDU",
-    "port_type": "port",
     "port_code": "CNCDU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHISHUI",
-    "port_type": "port",
     "port_code": "CNIII"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHIWAN",
-    "port_type": "port",
     "port_code": "CNCWN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHIZHOU",
-    "port_type": "port",
     "port_code": "CNCHI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHONGQING",
-    "port_type": "port",
     "port_code": "CNCQI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "CHUNG CHING",
-    "port_type": "port",
     "port_code": "CNCHU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DA CHAN BAY",
-    "port_type": "port",
     "port_code": "CNDCB"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DADUKOU",
-    "port_type": "port",
     "port_code": "CNDDK"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DAFENG",
-    "port_type": "port",
     "port_code": "CNDFG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DALIAN",
-    "port_type": "port",
     "port_code": "CNDAL"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DALIKOU",
-    "port_type": "port",
     "port_code": "CNALI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DAMAIYU",
-    "port_type": "port",
     "port_code": "CNDMY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DANDONG",
-    "port_type": "port",
     "port_code": "CNDDG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DONGBANG",
-    "port_type": "port",
     "port_code": "CNDBG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DONGGUAN",
-    "port_type": "port",
     "port_code": "CNDGG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DONGJIAKOU",
-    "port_type": "port",
     "port_code": "CNDJA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DONGSHAN",
-    "port_type": "port",
     "port_code": "CNDSN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DONGZHOU",
-    "port_type": "port",
     "port_code": "CNTOZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "DUSHAN",
-    "port_type": "port",
     "port_code": "CNDHN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FANG CHENG",
-    "port_type": "port",
     "port_code": "CNFAN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FOSHAN",
-    "port_type": "port",
     "port_code": "CNFOS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FUDING",
-    "port_type": "port",
     "port_code": "CNFUD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FULING",
-    "port_type": "port",
     "port_code": "CNFLG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FUQING",
-    "port_type": "port",
     "port_code": "CNFQG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FUSUI",
-    "port_type": "port",
     "port_code": "CNFSI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "FUZHOU",
-    "port_type": "port",
     "port_code": "CNFZG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GAOGANG",
-    "port_type": "port",
     "port_code": "CNGAO"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GAOLAN (ZHUHAI)",
-    "port_type": "port",
     "port_code": "CNGON"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GAOMING",
-    "port_type": "port",
     "port_code": "CNGOM"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GONG MING",
-    "port_type": "port",
     "port_code": "CNGOG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUANGAO",
-    "port_type": "port",
     "port_code": "CNGNA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUANGZHOU",
-    "port_type": "port",
     "port_code": "CNGZG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUANYAO",
-    "port_type": "port",
     "port_code": "CNGNY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUIGANG",
-    "port_type": "port",
     "port_code": "CNGUG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUISHAN",
-    "port_type": "port",
     "port_code": "CNGIS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "GUZHEN",
-    "port_type": "port",
     "port_code": "CNGZE"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HAIKOU",
-    "port_type": "port",
     "port_code": "CNHIG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HAIMEN",
-    "port_type": "port",
     "port_code": "CNHME"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HAINING",
-    "port_type": "port",
     "port_code": "CNHIN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HAITENG",
-    "port_type": "port",
     "port_code": "CNHAT"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HANGZHOU",
-    "port_type": "port",
     "port_code": "CNHAZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HESHAN",
-    "port_type": "port",
     "port_code": "CNHAS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HONGWAN",
-    "port_type": "port",
     "port_code": "CNHGW"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUADU",
-    "port_type": "port",
     "port_code": "CNHDU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUANGHUA",
-    "port_type": "port",
     "port_code": "CNHNH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUANGPU (GUANGZHOU)",
-    "port_type": "port",
     "port_code": "CNHUA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUANGSANGKOU",
-    "port_type": "port",
     "port_code": "CNHSK"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUANGSHI",
-    "port_type": "port",
     "port_code": "CNHSI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUIZHOU",
-    "port_type": "port",
     "port_code": "CNHUI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HULUDAO GANG",
-    "port_type": "port",
     "port_code": "CNHUD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUMEN",
-    "port_type": "port",
     "port_code": "CNHMN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "HUZHOU",
-    "port_type": "port",
     "port_code": "CNHZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JIANGMEN",
-    "port_type": "port",
     "port_code": "CNJMN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JIANGYIN",
-    "port_type": "port",
     "port_code": "CNJIA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JIAOXIN",
-    "port_type": "port",
     "port_code": "CNCNS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JINGJIANG",
-    "port_type": "port",
     "port_code": "CNJJG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JINGTANG (TANGSHAN)",
-    "port_type": "port",
     "port_code": "CNTGS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JINGZHOU",
-    "port_type": "port",
     "port_code": "CNJGZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JINING",
-    "port_type": "port",
     "port_code": "CNJNN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JINZHOU",
-    "port_type": "port",
     "port_code": "CNJNZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "JIUJIANG",
-    "port_type": "port",
     "port_code": "CNJIU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "KAIPING",
-    "port_type": "port",
     "port_code": "CNKAP"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LAIBIN",
-    "port_type": "port",
     "port_code": "CNLBI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LAIZHOU",
-    "port_type": "port",
     "port_code": "CNLZO"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LANSHAN",
-    "port_type": "port",
     "port_code": "CNLSN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LIANHUASHAN",
-    "port_type": "port",
     "port_code": "CNLIH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LIANYUNGANG",
-    "port_type": "port",
     "port_code": "CNLYG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LONGKOU",
-    "port_type": "port",
     "port_code": "CNLKU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LONGYAN",
-    "port_type": "port",
     "port_code": "CNLGY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LUOJINGTAN",
-    "port_type": "port",
     "port_code": "CNLJT"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LUOYUAN",
-    "port_type": "port",
     "port_code": "CNJLY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "LUZHOU",
-    "port_type": "port",
     "port_code": "CNLUZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "MA WAN",
-    "port_type": "port",
     "port_code": "CNMWN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "MAANSHAN",
-    "port_type": "port",
     "port_code": "CNMAA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "MAFANG",
-    "port_type": "port",
     "port_code": "CNSHM"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "MAJIADIAN",
-    "port_type": "port",
     "port_code": "CNMJD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "MAOMING",
-    "port_type": "port",
     "port_code": "CNMMI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANCHANG",
-    "port_type": "port",
     "port_code": "CNNCH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANGANG",
-    "port_type": "port",
     "port_code": "CNNGG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANHAI",
-    "port_type": "port",
     "port_code": "CNNAH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANJING",
-    "port_type": "port",
     "port_code": "CNNJG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANNING",
-    "port_type": "port",
     "port_code": "CNNNG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANSHA",
-    "port_type": "port",
     "port_code": "CNNSA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NANTONG",
-    "port_type": "port",
     "port_code": "CNNTG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NINGBI",
-    "port_type": "port",
     "port_code": "CNNIN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NINGBO",
-    "port_type": "port",
     "port_code": "CNNBG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "NINGDE",
-    "port_type": "port",
     "port_code": "CNNDE"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "PANJIN",
-    "port_type": "port",
     "port_code": "CNPAJ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "PUTIAN",
-    "port_type": "port",
     "port_code": "CNPUT"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QINGDAO",
-    "port_type": "port",
     "port_code": "CNQDG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QINGXI",
-    "port_type": "port",
     "port_code": "CNQXI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QINGYUAN",
-    "port_type": "port",
     "port_code": "CNQGY"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QINHUANGDAO",
-    "port_type": "port",
     "port_code": "CNSHP"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QINZHOU",
-    "port_type": "port",
     "port_code": "CNQZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "QUANZHOU",
-    "port_type": "port",
     "port_code": "CNQZL"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "RIZHAO",
-    "port_type": "port",
     "port_code": "CNRZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "RONGQI",
-    "port_type": "port",
     "port_code": "CNROQ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SANBU",
-    "port_type": "port",
     "port_code": "CNSBU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SANSHAN",
-    "port_type": "port",
     "port_code": "CNNHS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SANSHUI",
-    "port_type": "port",
     "port_code": "CNSJQ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SANYA",
-    "port_type": "port",
     "port_code": "CNSYA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHANGHAI",
-    "port_type": "port",
     "port_code": "CNSHG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHANHAIGUAN",
-    "port_type": "port",
     "port_code": "CNSHH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHANTOU",
-    "port_type": "port",
     "port_code": "CNSTG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHANWAI",
-    "port_type": "port",
     "port_code": "CNSAW"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHASHI",
-    "port_type": "port",
     "port_code": "CNSHS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHEKOU (SHENZHEN)",
-    "port_type": "port",
     "port_code": "CNSHK"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHENWAN",
-    "port_type": "port",
     "port_code": "CNSNW"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHIDAO",
-    "port_type": "port",
     "port_code": "CNSHD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHUIDONG",
-    "port_type": "port",
     "port_code": "CNSDG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SHUNDE",
-    "port_type": "port",
     "port_code": "CNSUD"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SIHUI",
-    "port_type": "port",
     "port_code": "CNSIH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SUQIAN",
-    "port_type": "port",
     "port_code": "CNSUQ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "SUZHOU",
-    "port_type": "port",
     "port_code": "CNSZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TAICANG",
-    "port_type": "port",
     "port_code": "CNTAC"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TAIPING",
-    "port_type": "port",
     "port_code": "CNTAP"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TAISHAN",
-    "port_type": "port",
     "port_code": "CNTIS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TAIZHOU",
-    "port_type": "port",
     "port_code": "CNTZO"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TIANJIN (XINGANG)",
-    "port_type": "port",
     "port_code": "CNTXG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TIESHAN",
-    "port_type": "port",
     "port_code": "CNBHT"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "TONGLING",
-    "port_type": "port",
     "port_code": "CNTOL"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WANXIAN",
-    "port_type": "port",
     "port_code": "CNWAX"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WEIFANG",
-    "port_type": "port",
     "port_code": "CNWEF"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WEIHAI",
-    "port_type": "port",
     "port_code": "CNWEI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WENZHOU",
-    "port_type": "port",
     "port_code": "CNWNZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WUHAN",
-    "port_type": "port",
     "port_code": "CNNHN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WUHU",
-    "port_type": "port",
     "port_code": "CNWHI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "WUZHOU",
-    "port_type": "port",
     "port_code": "CNWUZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XI AN",
-    "port_type": "port",
     "port_code": "CNXIA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XIAMEN",
-    "port_type": "port",
     "port_code": "CNXMG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XINGLIN",
-    "port_type": "port",
     "port_code": "CNXLN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XINGTAN",
-    "port_type": "port",
     "port_code": "CNXGT"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XINHUI",
-    "port_type": "port",
     "port_code": "CNXIN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XINLONG",
-    "port_type": "port",
     "port_code": "CNXNL"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XINSHA",
-    "port_type": "port",
     "port_code": "CNXNA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "XUZHOU",
-    "port_type": "port",
     "port_code": "CNXZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANGJIANG",
-    "port_type": "port",
     "port_code": "CNYJI"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANGPU BAY",
-    "port_type": "port",
     "port_code": "CNYPG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANGSHAN",
-    "port_type": "port",
     "port_code": "CNYSA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANGZHOU",
-    "port_type": "port",
     "port_code": "CNYZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANTAI",
-    "port_type": "port",
     "port_code": "CNYTG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YANTIAN (SHENZHEN)",
-    "port_type": "port",
     "port_code": "CNYTN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YIBIN",
-    "port_type": "port",
     "port_code": "CNYIB"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YICHANG",
-    "port_type": "port",
     "port_code": "CNYIC"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YINGJIANG",
-    "port_type": "port",
     "port_code": "CNYGJ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YINGKOU",
-    "port_type": "port",
     "port_code": "CNYIK"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YIXING",
-    "port_type": "port",
     "port_code": "CNYXS"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YIZHENG",
-    "port_type": "port",
     "port_code": "CNYIZ"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YUEYANG",
-    "port_type": "port",
     "port_code": "CNYYA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "YUNFU",
-    "port_type": "port",
     "port_code": "CNYUF"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHANGJIAGANG",
-    "port_type": "port",
     "port_code": "CNZJG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHANGZHOU",
-    "port_type": "port",
     "port_code": "CNZZH"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHANJIANG",
-    "port_type": "port",
     "port_code": "CNZHA"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHAOQING",
-    "port_type": "port",
     "port_code": "CNZQG"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHAPU",
-    "port_type": "port",
     "port_code": "CNZPU"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHENJIANG",
-    "port_type": "port",
     "port_code": "CNZHE"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHONGSHAN (XIAOLAN)",
-    "port_type": "port",
     "port_code": "CNZSN"
   },
   {
     "country_code": "CN",
     "country_name": "China",
     "port_name": "ZHOUSHAN",
-    "port_type": "port",
     "port_code": "CNZOS"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "AGRA",
-    "port_type": "port",
     "port_code": "INAGR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "AHMEDABAD",
-    "port_type": "port",
     "port_code": "INAMD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "AMINGAON",
-    "port_type": "port",
     "port_code": "INAMG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "ANKLESHWAR",
-    "port_type": "port",
     "port_code": "INAKV"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "AURANGABAD",
-    "port_type": "port",
     "port_code": "INAWM"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BALLABGARH",
-    "port_type": "port",
     "port_code": "INBGH"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BANGALORE",
-    "port_type": "port",
     "port_code": "INBLR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BHOPAL",
-    "port_type": "port",
     "port_code": "INBHO"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BIRATNAGAR",
-    "port_type": "port",
     "port_code": "INBNG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BOISAR",
-    "port_type": "port",
     "port_code": "INBSR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "BORKHEDI",
-    "port_type": "port",
     "port_code": "INBOK"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "CHAWAPAYAL (SAMRALA)",
-    "port_type": "port",
     "port_code": "INCPR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "CHENNAI (MADRAS)",
-    "port_type": "port",
     "port_code": "INMAA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "COCHIN (KOCHIN)",
-    "port_type": "port",
     "port_code": "INCOK"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DADRI",
-    "port_type": "port",
     "port_code": "INDRI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DANAGADI",
-    "port_type": "port",
     "port_code": "INDNG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DAULATABAD",
-    "port_type": "port",
     "port_code": "INDLB"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DEHLON",
-    "port_type": "port",
     "port_code": "INDEH"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DELHI",
-    "port_type": "port",
     "port_code": "INDEL"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "DURGAPUR",
-    "port_type": "port",
     "port_code": "INDUR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "FARIDABAD",
-    "port_type": "port",
     "port_code": "INFBD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "GANGAVARAM",
-    "port_type": "port",
     "port_code": "INGGV"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "GARHI HARSARU",
-    "port_type": "port",
     "port_code": "INGHR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "GREATER NOIDA",
-    "port_type": "port",
     "port_code": "INGNO"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "GURGAON",
-    "port_type": "port",
     "port_code": "INGGN"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "HALDIA PORT",
-    "port_type": "port",
     "port_code": "INHAL"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "HAZIRA",
-    "port_type": "port",
     "port_code": "INHZR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "HYDERABAD",
-    "port_type": "port",
     "port_code": "INHYD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "ICD KATHUWAS",
-    "port_type": "port",
     "port_code": "INCML"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "INDORE",
-    "port_type": "port",
     "port_code": "INDHA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "JAIGAD",
-    "port_type": "port",
     "port_code": "INJGD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "JAIPUR",
-    "port_type": "port",
     "port_code": "INJAI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "JAJPUR",
-    "port_type": "port",
     "port_code": "INJAJ"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "JODHPUR",
-    "port_type": "port",
     "port_code": "INJDG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KAKINADA",
-    "port_type": "port",
     "port_code": "INKAK"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KANDLA",
-    "port_type": "port",
     "port_code": "INIXY"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KANECH",
-    "port_type": "port",
     "port_code": "INSNI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KANPUR",
-    "port_type": "port",
     "port_code": "INKNU"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KASHIPUR",
-    "port_type": "port",
     "port_code": "INKSR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KATTUPALLI",
-    "port_type": "port",
     "port_code": "INKAT"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KOLKATA (ALIPORE)",
-    "port_type": "port",
     "port_code": "INAPR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KOLKATA (CALCUTTA)",
-    "port_type": "port",
     "port_code": "INCCU"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "KRISHNAPATNAM",
-    "port_type": "port",
     "port_code": "INKRI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "LONI",
-    "port_type": "port",
     "port_code": "INLON"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "LUDHIANA",
-    "port_type": "port",
     "port_code": "INLUH"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MALANPUR",
-    "port_type": "port",
     "port_code": "INMPR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MANDIDEEP",
-    "port_type": "port",
     "port_code": "INMNP"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MANGALORE",
-    "port_type": "port",
     "port_code": "INIXE"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MARMUGAO (MORMUGAO)",
-    "port_type": "port",
     "port_code": "INMRM"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MIHAN",
-    "port_type": "port",
     "port_code": "INKPK"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MODINAGER",
-    "port_type": "port",
     "port_code": "INMUZ"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MORADABAD",
-    "port_type": "port",
     "port_code": "INMOR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MORBI",
-    "port_type": "port",
     "port_code": "INMOB"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MUMBAI",
-    "port_type": "port",
     "port_code": "INBOM"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "MUNDRA",
-    "port_type": "port",
     "port_code": "INMUN"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "NAGPUR",
-    "port_type": "port",
     "port_code": "INNAG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "NHAVA SHEVA",
-    "port_type": "port",
     "port_code": "INNSA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PALI",
-    "port_type": "port",
     "port_code": "INPKR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PALWAL",
-    "port_type": "port",
     "port_code": "INPWL"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PANIPAT",
-    "port_type": "port",
     "port_code": "INPNI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PARADIP",
-    "port_type": "port",
     "port_code": "INPRT"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PARADIP GARH",
-    "port_type": "port",
     "port_code": "INPRG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PATLI",
-    "port_type": "port",
     "port_code": "INPTL"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PATLI GURGAON",
-    "port_type": "port",
     "port_code": "INPAT"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PATPARGANJ",
-    "port_type": "port",
     "port_code": "INPPG"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PAYAL",
-    "port_type": "port",
     "port_code": "INPAY"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PIPAVAV",
-    "port_type": "port",
     "port_code": "INPPV"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PITHAMPUR",
-    "port_type": "port",
     "port_code": "INPIR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "PYALA",
-    "port_type": "port",
     "port_code": "INPYL"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "RAIPUR",
-    "port_type": "port",
     "port_code": "INRPR"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "REWARI",
-    "port_type": "port",
     "port_code": "INREA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "SACHANA ICD VIRAMGAM",
-    "port_type": "port",
     "port_code": "INJKA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "SAHNEWAL",
-    "port_type": "port",
     "port_code": "INSWA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "SANAND",
-    "port_type": "port",
     "port_code": "INSAA"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "SONIPAT",
-    "port_type": "port",
     "port_code": "INSON"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "TARAPUR",
-    "port_type": "port",
     "port_code": "INTRP"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "THIMMAPUR",
-    "port_type": "port",
     "port_code": "INTMX"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "THIRUVANANTHAPURAM",
-    "port_type": "port",
     "port_code": "INTRV"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "TIHI",
-    "port_type": "port",
     "port_code": "INTI3"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "TUGHLAKABAD",
-    "port_type": "port",
     "port_code": "INTKD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "TUMB",
-    "port_type": "port",
     "port_code": "INTUB"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "TUTICORIN",
-    "port_type": "port",
     "port_code": "INTUT"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VADHARVA",
-    "port_type": "port",
     "port_code": "INVDH"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VADODARA",
-    "port_type": "port",
     "port_code": "INBDQ"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VALSAD",
-    "port_type": "port",
     "port_code": "INVSD"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VAPI",
-    "port_type": "port",
     "port_code": "INVPI"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VISAKHAPATNAM",
-    "port_type": "port",
     "port_code": "INVTZ"
   },
   {
     "country_code": "IN",
     "country_name": "India",
     "port_name": "VIZHINJAM INTERNATIONAL SEA PORT",
-    "port_type": "port",
     "port_code": "INVZJ"
   },
   {
     "country_code": "HK",
     "country_name": "Hong Kong China",
     "port_name": "HONG KONG",
-    "port_type": "port",
     "port_code": "HKHKG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "AMBON",
-    "port_type": "port",
     "port_code": "IDAMQ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BAKAUHENI",
-    "port_type": "port",
     "port_code": "IDTKG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BALIKPAPAN",
-    "port_type": "port",
     "port_code": "IDBPN"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BANJARMASIN",
-    "port_type": "port",
     "port_code": "IDBDJ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BATAM",
-    "port_type": "port",
     "port_code": "IDBTH"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BATU AMPAR",
-    "port_type": "port",
     "port_code": "IDBUR"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BATULICIN",
-    "port_type": "port",
     "port_code": "IDBTW"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BAUBAU",
-    "port_type": "port",
     "port_code": "IDBUW"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BELAWAN",
-    "port_type": "port",
     "port_code": "IDBLW"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BENDA",
-    "port_type": "port",
     "port_code": "IDBND"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BENETE",
-    "port_type": "port",
     "port_code": "IDBEN"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BENGKULU",
-    "port_type": "port",
     "port_code": "IDBKS"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BENOA (BALI)",
-    "port_type": "port",
     "port_code": "IDBOA"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BIAK",
-    "port_type": "port",
     "port_code": "IDBIK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BITUNG",
-    "port_type": "port",
     "port_code": "IDBIT"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "BUATAN",
-    "port_type": "port",
     "port_code": "IDBUN"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "DUMAI",
-    "port_type": "port",
     "port_code": "IDDUM"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "FUTONG",
-    "port_type": "port",
     "port_code": "IDFTG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "GORONTALO",
-    "port_type": "port",
     "port_code": "IDGTO"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "GRESIK",
-    "port_type": "port",
     "port_code": "IDGRE"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "JAKARTA",
-    "port_type": "port",
     "port_code": "IDJKT"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "JAMBI",
-    "port_type": "port",
     "port_code": "IDDJB"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "JAYAPURA",
-    "port_type": "port",
     "port_code": "IDDJJ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KENDARI",
-    "port_type": "port",
     "port_code": "IDKDI"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KIJANG",
-    "port_type": "port",
     "port_code": "IDKIJ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KUALA TANJUNG",
-    "port_type": "port",
     "port_code": "IDKTJ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KUMAI",
-    "port_type": "port",
     "port_code": "IDKUM"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KUNDUR",
-    "port_type": "port",
     "port_code": "IDKNR"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "KUPANG",
-    "port_type": "port",
     "port_code": "IDKOE"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "LUBUK GAUNG",
-    "port_type": "port",
     "port_code": "IDLTT"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "LUWUK",
-    "port_type": "port",
     "port_code": "IDLUW"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MAKASSAR",
-    "port_type": "port",
     "port_code": "IDMAK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MANOKWARI",
-    "port_type": "port",
     "port_code": "IDMKW"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MAUMERE",
-    "port_type": "port",
     "port_code": "IDMOF"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MERAK",
-    "port_type": "port",
     "port_code": "IDMRK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MERAUKE",
-    "port_type": "port",
     "port_code": "IDMKQ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "MUNTOK",
-    "port_type": "port",
     "port_code": "IDMUO"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "NABIRE",
-    "port_type": "port",
     "port_code": "IDNBX"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "NUNUKAN",
-    "port_type": "port",
     "port_code": "IDNNX"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "OGAN KOMERING HILIR",
-    "port_type": "port",
     "port_code": "IDOGA"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PADANG",
-    "port_type": "port",
     "port_code": "IDPDG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PADANG (TELUKBAYUR)",
-    "port_type": "port",
     "port_code": "IDTBR"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PALEMBANG",
-    "port_type": "port",
     "port_code": "IDPLM"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PALU",
-    "port_type": "port",
     "port_code": "IDPAL"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PANGKAL BALAM",
-    "port_type": "port",
     "port_code": "IDPGX"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PANJANG",
-    "port_type": "port",
     "port_code": "IDPNJ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PANTOLOAN",
-    "port_type": "port",
     "port_code": "IDPTL"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PEKANBARU",
-    "port_type": "port",
     "port_code": "IDPKU"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PERAWANG",
-    "port_type": "port",
     "port_code": "IDPER"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "POMAKO",
-    "port_type": "port",
     "port_code": "IDPMK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PONTIANAK",
-    "port_type": "port",
     "port_code": "IDPNK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "PORT OF DOBO",
-    "port_type": "port",
     "port_code": "IDDOB"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SAMARINDA",
-    "port_type": "port",
     "port_code": "IDSRI"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SAMPIT",
-    "port_type": "port",
     "port_code": "IDSMQ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SAUMLAKI",
-    "port_type": "port",
     "port_code": "IDSXK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SEKUPANG",
-    "port_type": "port",
     "port_code": "IDSKP"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SEMARANG",
-    "port_type": "port",
     "port_code": "IDSRG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SERUI",
-    "port_type": "port",
     "port_code": "IDZRI"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SIBOLGA",
-    "port_type": "port",
     "port_code": "IDSLG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SORONG",
-    "port_type": "port",
     "port_code": "IDSOQ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "STAGEN",
-    "port_type": "port",
     "port_code": "IDSTG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SUMBAWA",
-    "port_type": "port",
     "port_code": "IDSWQ"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SUNGAIGERONG",
-    "port_type": "port",
     "port_code": "IDSUG"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "SURABAYA",
-    "port_type": "port",
     "port_code": "IDSUB"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TANJUNG SEKONG",
-    "port_type": "port",
     "port_code": "IDTSE"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TARAKAN",
-    "port_type": "port",
     "port_code": "IDTRK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TEBINGTINGGI",
-    "port_type": "port",
     "port_code": "IDTTI"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TERNATE",
-    "port_type": "port",
     "port_code": "IDTTE"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TIMIKA",
-    "port_type": "port",
     "port_code": "IDTMK"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TOLITOLI",
-    "port_type": "port",
     "port_code": "IDTLI"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "TUAL",
-    "port_type": "port",
     "port_code": "IDTUA"
   },
   {
     "country_code": "ID",
     "country_name": "Indonesia",
     "port_name": "UJUNG PANDANG",
-    "port_type": "port",
     "port_code": "IDUPG"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "ABURATSU",
-    "port_type": "port",
     "port_code": "JPABU"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "AKITA",
-    "port_type": "port",
     "port_code": "JPAXT"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "CHIBA",
-    "port_type": "port",
     "port_code": "JPCHB"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "FUKUYAMA",
-    "port_type": "port",
     "port_code": "JPFKY"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "FUSHIKI",
-    "port_type": "port",
     "port_code": "JPFSK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HACHINOHE",
-    "port_type": "port",
     "port_code": "JPHHE"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HAKATA",
-    "port_type": "port",
     "port_code": "JPHTD"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HAKODATE",
-    "port_type": "port",
     "port_code": "JPHKD"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HAMADA",
-    "port_type": "port",
     "port_code": "JPHMD"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HANNAN KO",
-    "port_type": "port",
     "port_code": "JPHAN"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HIBI",
-    "port_type": "port",
     "port_code": "JPHIB"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HIBIKI",
-    "port_type": "port",
     "port_code": "JPHBK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HIBIKINADA",
-    "port_type": "port",
     "port_code": "JPHBI"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HIROSHIMA",
-    "port_type": "port",
     "port_code": "JPHIJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HITACHINAKA",
-    "port_type": "port",
     "port_code": "JPHIC"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "HOSOSHIMA",
-    "port_type": "port",
     "port_code": "JPHSM"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "IMABARI",
-    "port_type": "port",
     "port_code": "JPIMB"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "IMARI",
-    "port_type": "port",
     "port_code": "JPIMI"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "ISHIGAKI",
-    "port_type": "port",
     "port_code": "JPISG"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "ISHIKARI",
-    "port_type": "port",
     "port_code": "JPISI"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "ISHINOMAKI",
-    "port_type": "port",
     "port_code": "JPISM"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "IWAKUNI",
-    "port_type": "port",
     "port_code": "JPIWK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "IYOMISHIMA",
-    "port_type": "port",
     "port_code": "JPIYM"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KAGOSHIMA",
-    "port_type": "port",
     "port_code": "JPKOJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KAMAISHI",
-    "port_type": "port",
     "port_code": "JPKIS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KAMISHIMAGAI",
-    "port_type": "port",
     "port_code": "JPKSG"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KANAZAWA",
-    "port_type": "port",
     "port_code": "JPKNZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KASHIMA",
-    "port_type": "port",
     "port_code": "JPKSM"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KAWASAKI",
-    "port_type": "port",
     "port_code": "JPKWS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KITAKYUSHU",
-    "port_type": "port",
     "port_code": "JPKKJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KOBE",
-    "port_type": "port",
     "port_code": "JPUKB"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KOCHI",
-    "port_type": "port",
     "port_code": "JPKCZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KOKURA",
-    "port_type": "port",
     "port_code": "JPKOK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KUMAMOTO",
-    "port_type": "port",
     "port_code": "JPKMJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KURE",
-    "port_type": "port",
     "port_code": "JPKRE"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "KUSHIRO",
-    "port_type": "port",
     "port_code": "JPKUH"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MAIZURU",
-    "port_type": "port",
     "port_code": "JPMAI"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MATSUYAMA",
-    "port_type": "port",
     "port_code": "JPMYJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MIIKE",
-    "port_type": "port",
     "port_code": "JPMII"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MISHIMA",
-    "port_type": "port",
     "port_code": "JPMKX"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MIZUSHIMA",
-    "port_type": "port",
     "port_code": "JPMIZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MOJI",
-    "port_type": "port",
     "port_code": "JPMOJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "MURORAN",
-    "port_type": "port",
     "port_code": "JPMUR"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NAGASAKI",
-    "port_type": "port",
     "port_code": "JPNGS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NAGOYA",
-    "port_type": "port",
     "port_code": "JPNGO"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NAHA KO",
-    "port_type": "port",
     "port_code": "JPNAH"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NAKANOSEKI",
-    "port_type": "port",
     "port_code": "JPNAN"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NAOETSU",
-    "port_type": "port",
     "port_code": "JPNAO"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "NIIGATA",
-    "port_type": "port",
     "port_code": "JPKIJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OFUNATO",
-    "port_type": "port",
     "port_code": "JPOFO"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OITA",
-    "port_type": "port",
     "port_code": "JPOIT"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OMAEZAKI",
-    "port_type": "port",
     "port_code": "JPOMZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "ONAHAMA",
-    "port_type": "port",
     "port_code": "JPONA"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OSAKA",
-    "port_type": "port",
     "port_code": "JPOSA"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OTAKE",
-    "port_type": "port",
     "port_code": "JPOTK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "OTARU",
-    "port_type": "port",
     "port_code": "JPOTR"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SAKAI-SENBOKU",
-    "port_type": "port",
     "port_code": "JPSBK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SAKAIMINATO",
-    "port_type": "port",
     "port_code": "JPSMN"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SAKATA",
-    "port_type": "port",
     "port_code": "JPSKT"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SENDAI",
-    "port_type": "port",
     "port_code": "JPSDJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SHIBUSHI",
-    "port_type": "port",
     "port_code": "JPSBS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SHIKOKUCHUO",
-    "port_type": "port",
     "port_code": "JPSKZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SHIMIZU",
-    "port_type": "port",
     "port_code": "JPSMZ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SHIMONOSEKI",
-    "port_type": "port",
     "port_code": "JPSHS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "SHUNAN",
-    "port_type": "port",
     "port_code": "JPSHA"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TAKAMATSU",
-    "port_type": "port",
     "port_code": "JPTAK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOBATA",
-    "port_type": "port",
     "port_code": "JPTBT"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOKUSHIMA",
-    "port_type": "port",
     "port_code": "JPTKS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOKUYAMA",
-    "port_type": "port",
     "port_code": "JPTKY"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOKYO",
-    "port_type": "port",
     "port_code": "JPTYO"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOMAKOMAI",
-    "port_type": "port",
     "port_code": "JPTMK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOYAMA",
-    "port_type": "port",
     "port_code": "JPTOY"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOYAMASHIN",
-    "port_type": "port",
     "port_code": "JPTOS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TOYOHASHI",
-    "port_type": "port",
     "port_code": "JPTHS"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "TSURUGA",
-    "port_type": "port",
     "port_code": "JPTRG"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "UBE",
-    "port_type": "port",
     "port_code": "JPUBJ"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "WAKAYAMA",
-    "port_type": "port",
     "port_code": "JPWAK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "YATSUSHIRO",
-    "port_type": "port",
     "port_code": "JPYAT"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "YOKKAICHI",
-    "port_type": "port",
     "port_code": "JPYKK"
   },
   {
     "country_code": "JP",
     "country_name": "Japan",
     "port_name": "YOKOHAMA",
-    "port_type": "port",
     "port_code": "JPYOK"
-  },
-  {
-    "country_code": "KE",
-    "country_name": "Kenya",
-    "port_name": "LAMU",
-    "port_type": "port",
-    "port_code": "KELAU"
-  },
-  {
-    "country_code": "KE",
-    "country_name": "Kenya",
-    "port_name": "MOMBASA",
-    "port_type": "port",
-    "port_code": "KEMBA"
-  },
-  {
-    "country_code": "KE",
-    "country_name": "Kenya",
-    "port_name": "NAIROBI",
-    "port_type": "port",
-    "port_code": "KENBO"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "BINTULU",
-    "port_type": "port",
     "port_code": "MYBTU"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "EHOLA",
-    "port_type": "port",
     "port_code": "MYEHL"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "JOHOR (PASIR GUDANG)",
-    "port_type": "port",
     "port_code": "MYPGU"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "KEMAMAN",
-    "port_type": "port",
     "port_code": "MYKEM"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "KOTA KINABALU",
-    "port_type": "port",
     "port_code": "MYBKI"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "KUANTAN",
-    "port_type": "port",
     "port_code": "MYKUA"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "KUCHING",
-    "port_type": "port",
     "port_code": "MYKCH"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "LABUAN",
-    "port_type": "port",
     "port_code": "MYLBU"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "LAHAD DATU",
-    "port_type": "port",
     "port_code": "MYLDU"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "MIRI",
-    "port_type": "port",
     "port_code": "MYMYY"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "PELABUHAN SANDAKAN",
-    "port_type": "port",
     "port_code": "MYSDK"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "PENANG",
-    "port_type": "port",
     "port_code": "MYPEN"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "PENGERANG",
-    "port_type": "port",
     "port_code": "MYPGG"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "PORT KLANG (PORT KELANG)",
-    "port_type": "port",
     "port_code": "MYPKG"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "SIBU",
-    "port_type": "port",
     "port_code": "MYSBW"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "TANJUNG MANIS",
-    "port_type": "port",
     "port_code": "MYTMP"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "TANJUNG PELEPAS",
-    "port_type": "port",
     "port_code": "MYTPP"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "TANJUNG SETAPA",
-    "port_type": "port",
     "port_code": "MYTGS"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "TAWAU",
-    "port_type": "port",
     "port_code": "MYTWU"
   },
   {
     "country_code": "MY",
     "country_name": "Malaysia",
     "port_name": "WESTPORTS",
-    "port_type": "port",
     "port_code": "MYWSP"
-  },
-  {
-    "country_code": "MZ",
-    "country_name": "Mozambique",
-    "port_name": "BEIRA",
-    "port_type": "port",
-    "port_code": "MZBEW"
-  },
-  {
-    "country_code": "MZ",
-    "country_name": "Mozambique",
-    "port_name": "MAPUTO",
-    "port_type": "port",
-    "port_code": "MZMPM"
-  },
-  {
-    "country_code": "MZ",
-    "country_name": "Mozambique",
-    "port_name": "NACALA",
-    "port_type": "port",
-    "port_code": "MZMNC"
-  },
-  {
-    "country_code": "MZ",
-    "country_name": "Mozambique",
-    "port_name": "PEMBA",
-    "port_type": "port",
-    "port_code": "MZPMA"
-  },
-  {
-    "country_code": "MZ",
-    "country_name": "Mozambique",
-    "port_name": "QUELIMANE",
-    "port_type": "port",
-    "port_code": "MZUEL"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "AUCKLAND",
-    "port_type": "port",
     "port_code": "NZAKL"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "BLUFF HARBOR",
-    "port_type": "port",
     "port_code": "NZBLU"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "DEVONPORT",
-    "port_type": "port",
     "port_code": "NZDEV"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "LYTTELTON",
-    "port_type": "port",
     "port_code": "NZLYT"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "MARSDEN POINT",
-    "port_type": "port",
     "port_code": "NZMAP"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "NAPIER",
-    "port_type": "port",
     "port_code": "NZNPE"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "NEW PLYMOUTH",
-    "port_type": "port",
     "port_code": "NZNPL"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "PALMERSTON NORTH",
-    "port_type": "port",
     "port_code": "NZPMR"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "PORT CHALMERS",
-    "port_type": "port",
     "port_code": "NZPOE"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "PORT NELSON",
-    "port_type": "port",
     "port_code": "NZPON"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "TAURANGA",
-    "port_type": "port",
     "port_code": "NZTRG"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "TIMARU",
-    "port_type": "port",
     "port_code": "NZTIU"
   },
   {
     "country_code": "NZ",
     "country_name": "New Zealand",
     "port_name": "WELLINGTON",
-    "port_type": "port",
     "port_code": "NZWLG"
   },
   {
     "country_code": "PK",
     "country_name": "Pakistan",
     "port_name": "GWADAR",
-    "port_type": "port",
     "port_code": "PKGWD"
   },
   {
     "country_code": "PK",
     "country_name": "Pakistan",
     "port_name": "KARACHI",
-    "port_type": "port",
     "port_code": "PKKHI"
   },
   {
     "country_code": "PK",
     "country_name": "Pakistan",
     "port_name": "LAHORE",
-    "port_type": "port",
     "port_code": "PKLHE"
   },
   {
     "country_code": "PK",
     "country_name": "Pakistan",
     "port_name": "MUHAMMAD BIN QASIM (PORT QASIM)",
-    "port_type": "port",
     "port_code": "PKBQM"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "BATANGAS",
-    "port_type": "port",
     "port_code": "PHBTG"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "BUGO",
-    "port_type": "port",
     "port_code": "PHBUG"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "CAGAYAN DE ORO",
-    "port_type": "port",
     "port_code": "PHCGY"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "CEBU",
-    "port_type": "port",
     "port_code": "PHCEB"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "DAVAO",
-    "port_type": "port",
     "port_code": "PHDVO"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "DUMAGUETE",
-    "port_type": "port",
     "port_code": "PHDGT"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "GENERAL SANTOS",
-    "port_type": "port",
     "port_code": "PHGES"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "ILOILO",
-    "port_type": "port",
     "port_code": "PHILO"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "MANILA",
-    "port_type": "port",
     "port_code": "PHMNL"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "PANABO",
-    "port_type": "port",
     "port_code": "PHPAN"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "PILAR",
-    "port_type": "port",
     "port_code": "PHPLR"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "SUBIC BAY",
-    "port_type": "port",
     "port_code": "PHSFS"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "TACLOBAN",
-    "port_type": "port",
     "port_code": "PHTAC"
   },
   {
     "country_code": "PH",
     "country_name": "Philippines",
     "port_name": "ZAMBOANGA",
-    "port_type": "port",
     "port_code": "PHZAM"
   },
   {
     "country_code": "SG",
     "country_name": "Singapore",
     "port_name": "SINGAPORE",
-    "port_type": "port",
     "port_code": "SGSIN"
-  },
-  {
-    "country_code": "SO",
-    "country_name": "Somalia",
-    "port_name": "BERBERA",
-    "port_type": "port",
-    "port_code": "SOBBO"
-  },
-  {
-    "country_code": "SO",
-    "country_name": "Somalia",
-    "port_name": "KISMAYU",
-    "port_type": "port",
-    "port_code": "SOKMU"
-  },
-  {
-    "country_code": "SO",
-    "country_name": "Somalia",
-    "port_name": "MOGADISHU",
-    "port_type": "port",
-    "port_code": "SOMGQ"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "BUSAN (PUSAN)",
-    "port_type": "port",
     "port_code": "KRPUS"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "DAESAN",
-    "port_type": "port",
     "port_code": "KRTSN"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "DONGHAE",
-    "port_type": "port",
     "port_code": "KRTGH"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "GUNSAN",
-    "port_type": "port",
     "port_code": "KRKUV"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "GWANGJU",
-    "port_type": "port",
     "port_code": "KRKWU"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "GWANGYANG (KWANGYANG)",
-    "port_type": "port",
     "port_code": "KRKAN"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "INCHON (INCHEON)",
-    "port_type": "port",
     "port_code": "KRINC"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "MASAN",
-    "port_type": "port",
     "port_code": "KRMAS"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "OKGYE",
-    "port_type": "port",
     "port_code": "KROKK"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "OKPO",
-    "port_type": "port",
     "port_code": "KROKP"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "POHANG",
-    "port_type": "port",
     "port_code": "KRKPO"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "PYEONGTAEK",
-    "port_type": "port",
     "port_code": "KRPTK"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "SEOSAN",
-    "port_type": "port",
     "port_code": "KRSSA"
   },
   {
     "country_code": "KR",
     "country_name": "South Korea",
     "port_name": "ULSAN",
-    "port_type": "port",
     "port_code": "KRUSN"
   },
   {
     "country_code": "LK",
     "country_name": "Sri Lanka",
     "port_name": "COLOMBO",
-    "port_type": "port",
     "port_code": "LKCMB"
   },
   {
     "country_code": "LK",
     "country_name": "Sri Lanka",
     "port_name": "HAMBANTOTA",
-    "port_type": "port",
     "port_code": "LKHBA"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "KAOHSIUNG",
-    "port_type": "port",
     "port_code": "TWKHH"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "KEELUNG",
-    "port_type": "port",
     "port_code": "TWKEL"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "LONGMEN",
-    "port_type": "port",
     "port_code": "TWLGM"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "NANZHOU",
-    "port_type": "port",
     "port_code": "TWNAN"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "SHALU",
-    "port_type": "port",
     "port_code": "TWSHA"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "TAICHUNG",
-    "port_type": "port",
     "port_code": "TWTXG"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "TAIPEI",
-    "port_type": "port",
     "port_code": "TWTPE"
   },
   {
     "country_code": "TW",
     "country_name": "Taiwan China",
     "port_name": "TAOYUAN",
-    "port_type": "port",
     "port_code": "TWTYN"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "BANGKOK",
-    "port_type": "port",
     "port_code": "THBKK"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "LAEM CHABANG",
-    "port_type": "port",
     "port_code": "THLCH"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "LAT KRABANG",
-    "port_type": "port",
     "port_code": "THLKR"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "PHUKET",
-    "port_type": "port",
     "port_code": "THHKT"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "SAHATHAI",
-    "port_type": "port",
     "port_code": "THSCS"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "SAMUT PRAKARN",
-    "port_type": "port",
     "port_code": "THSAP"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "SONGKHLA",
-    "port_type": "port",
     "port_code": "THSGK"
   },
   {
     "country_code": "TH",
     "country_name": "Thailand",
     "port_name": "SRIRACHA",
-    "port_type": "port",
     "port_code": "THSRI"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "BINH DUONG",
-    "port_type": "port",
     "port_code": "VNBDU"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "CAI LAN",
-    "port_type": "port",
     "port_code": "VNCLN"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "CAI MEP",
-    "port_type": "port",
     "port_code": "VNCMT"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "CHU LAI",
-    "port_type": "port",
     "port_code": "VNC8Q"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "DA NANG",
-    "port_type": "port",
     "port_code": "VNDAD"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "DONG NAI",
-    "port_type": "port",
     "port_code": "VNDNA"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "HAI PHONG (HAIPHONG)",
-    "port_type": "port",
     "port_code": "VNHPH"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "HO CHI MINH (CAT LAI)",
-    "port_type": "port",
     "port_code": "VNSGN"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "NGHI SON",
-    "port_type": "port",
     "port_code": "VNNGH"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "PHU MY",
-    "port_type": "port",
     "port_code": "VNPHU"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "PHUOC LONG",
-    "port_type": "port",
     "port_code": "VNPHG"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "QUI NHON",
-    "port_type": "port",
     "port_code": "VNUIH"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "VI THANH",
-    "port_type": "port",
     "port_code": "VNVTH"
   },
   {
     "country_code": "VN",
     "country_name": "Vietnam",
     "port_name": "VUNG TAU",
-    "port_type": "port",
     "port_code": "VNVUT"
-  },
-  {
-    "country_code": "0",
-    "country_name": "",
-    "port_name": "",
-    "port_type": "",
-    "port_code": "#N/A"
-  },
-  {
-    "country_code": "0",
-    "country_name": "",
-    "port_name": "",
-    "port_type": "",
-    "port_code": "#N/A"
   }
 ]

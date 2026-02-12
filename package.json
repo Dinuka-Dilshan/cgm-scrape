@@ -17,9 +17,12 @@
     "tsx": "^4.21.0"
   },
   "dependencies": {
+    "bottleneck": "^2.19.5",
+    "camoufox-js": "^0.8.5",
     "csv-parse": "^6.1.0",
     "p-limit": "^7.3.0",
     "patchright": "^1.57.0",
-    "playwright": "^1.58.2"
+    "playwright": "^1.58.2",
+    "scrapfly-sdk": "^0.7.3"
   }
 }
